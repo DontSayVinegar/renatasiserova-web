@@ -1,7 +1,59 @@
 {
-  "syncedAt": "2026-11-26T13:28:19.369Z",
+  "syncedAt": "2026-11-30T12:01:30.635Z",
   "source": "remax-scrape",
   "listings": [
+    {
+      "id": "454104",
+      "ref": "218-NP07597",
+      "slug": "pronajem-domu-145-m2-praha-10-lipany",
+      "source": "remax-scrape",
+      "sourceUrl": "https://www.remax-czech.cz/reality/detail/454104/pronajem-domu-145-m2-praha-10-lipany",
+      "title": {
+        "cs": "Pronájem domu 145 m², Praha 10 - Lipany",
+        "en": "House for rent, 145 m², Prague 10 - Lipany"
+      },
+      "description": {
+        "cs": "Pronájem domu 4+kk s prosklenou terasou a pozemkem 400m²\n\nNabízíme k pronájmu řadový rodinný dům s dispozicí 4+kk+samostatná šatna (145m²+50m² zimní zahrada) s pozemkem 400m².\nDům má několik důležitých pozitiv:\n1)\tPronajímá se s nábytkem\n2)\tSamostatná šatna u ložnice\n3)\tTepelné čerpadlo i plynový kotel\n4)\tDvě parkovací místa před domem\n5)\tPlně uzavíratelná terasa\nV přízemí se nachází obývací pokoj s kuchyňským koutem a zastřešenou terasou se vstupem do zahrady. V 1.patře se pak nacházejí dva pokoje, samostatná šatna a koupelna a v podkroví je další velký pokoj a malá pracovna.\nObec Lipany se nachází mezi obcí Říčany a Uhříněves.  Lokalita je přesně pro ty, kteří hledají kombinaci přírody a Prahy na dosah. Do Prahy se dostanete autem po D1 nebo autobusem na Chodov nebo pak vlakem z Uhříněvsi.\nDům je připojený na veřejný vodovod i kanalizaci. Ve sklepě je technické zázemí včetně pračky.\nDům nemá vypracovaný PENB, proto uvádíme třídu G, aktuální zálohy na elektřinu jsou 4 300,-kč.\nTopení a ohřev vody je zajištěn tepelným čerpadlem  a v případě velkých mrazů je k dispozici i plynový kotel. Garáž není součástí pronájmu.\nKauce je 80 000,-kč, měsíční nájem 40 000,-kč, elektřina a plyn bude převedena na nájemce.\nDům je volný ihned.\nVřele doporučuji prohlídku\nPronajímající si vyhrazuje právo vybrat nájemce na základě jím zvolených kritérií.",
+        "en": "4+kk house to let with a glazed terrace and 400m² of land\n\nWe are offering a terraced house for rent with a 4+kk layout plus a separate walk-in wardrobe (145m² + 50m² conservatory) and a 400m² plot.\nThe house has several key advantages:\n1)  Let fully furnished\n2)  Separate walk-in wardrobe next to the bedroom\n3)  Heat pump and gas boiler\n4)  Two parking spaces in front of the house\n5)  Fully enclosed terrace\nOn the ground floor, there is a living room with a kitchenette and a covered terrace leading out to the garden. On the first floor, there are two bedrooms, a separate walk-in wardrobe and a bathroom, whilst the loft features another large room and a small study.\nThe village of Lipany is situated between the villages of Říčany and Uhříněves.  The location is ideal for those seeking a combination of the countryside and Prague within easy reach. You can reach Prague by car via the D1 motorway, by bus to Chodov, or by train from Uhříněves.\nThe house is connected to the mains water supply and sewerage system. The basement houses the utility area, including a washing machine.\nThe house does not have a valid Energy Performance Certificate (PENB), so we have assigned it energy efficiency class G; current electricity advance payments amount to 4,300 CZK.\nHeating and hot water are provided by a heat pump, and a gas boiler is also available in the event of severe frosts. The garage is not included in the tenancy.\nThe deposit is 80,000 CZK, the monthly rent is 40,000 CZK, and the electricity and gas contracts will be transferred to the tenant.\nThe house is available immediately.\nI highly recommend a viewing.\nThe landlord reserves the right to select a tenant based on criteria of their choosing."
+      },
+      "offerType": "rent",
+      "propertyType": "house",
+      "disposition": null,
+      "price": {
+        "amount": 40000,
+        "currency": "CZK",
+        "period": "month",
+        "note": null
+      },
+      "areaM2": 145,
+      "landAreaM2": 400,
+      "location": {
+        "municipality": "Praha 10 - Lipany",
+        "district": "Praha-Kolovraty",
+        "region": "Hlavní město Praha"
+      },
+      "status": "active",
+      "images": [
+        "/src/assets/listings/454104/3688075.jpg",
+        "/src/assets/listings/454104/3688087.jpg",
+        "/src/assets/listings/454104/3688088.jpg",
+        "/src/assets/listings/454104/3688089.jpg",
+        "/src/assets/listings/454104/3688090.jpg",
+        "/src/assets/listings/454104/3688091.jpg",
+        "/src/assets/listings/454104/3688092.jpg",
+        "/src/assets/listings/454104/3688072.jpg",
+        "/src/assets/listings/454104/3688074.jpg",
+        "/src/assets/listings/454104/3688073.jpg",
+        "/src/assets/listings/454104/3688076.jpg",
+        "/src/assets/listings/454104/3688077.jpg",
+        "/src/assets/listings/454104/3688078.jpg",
+        "/src/assets/listings/454104/3688079.jpg",
+        "/src/assets/listings/454104/3688080.jpg"
+      ],
+      "firstSeen": "2026-11-30T12:01:30.635Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
+      "statusChangedAt": "2026-11-30T12:01:30.635Z"
+    },
     {
       "id": "453779",
       "ref": "218-NP07587",
@@ -51,7 +103,7 @@
         "/src/assets/listings/453779/3680693.jpg"
       ],
       "firstSeen": "2026-11-24T12:47:21.919Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-24T12:47:21.919Z"
     },
     {
@@ -98,7 +150,7 @@
         "/src/assets/listings/453611/3677389.jpg"
       ],
       "firstSeen": "2026-11-21T10:01:44.740Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-24T12:47:21.919Z"
     },
     {
@@ -150,7 +202,7 @@
         "/src/assets/listings/453414/3673033.jpg"
       ],
       "firstSeen": "2026-11-20T10:17:07.329Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-24T12:47:21.919Z"
     },
     {
@@ -201,7 +253,7 @@
         "/src/assets/listings/453406/3672927.jpg"
       ],
       "firstSeen": "2026-11-19T10:35:43.261Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-19T10:35:43.261Z"
     },
     {
@@ -253,7 +305,7 @@
         "/src/assets/listings/452124/3645700.jpg"
       ],
       "firstSeen": "2026-11-02T09:46:18.922Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-02T09:46:18.922Z"
     },
     {
@@ -305,7 +357,7 @@
         "/src/assets/listings/452037/3643506.jpg"
       ],
       "firstSeen": "2026-10-31T08:39:12.459Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-10-31T08:39:12.459Z"
     },
     {
@@ -390,7 +442,7 @@
         "/src/assets/listings/448026/3556229.jpg"
       ],
       "firstSeen": "2026-09-11T07:24:32.597Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-11T09:42:32.471Z"
     },
     {
@@ -505,7 +557,7 @@
         "/src/assets/listings/444172/3466234.jpg"
       ],
       "firstSeen": "2026-07-17T05:26:38.775Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-09-17T07:54:09.829Z"
     },
     {
@@ -557,7 +609,7 @@
         "/src/assets/listings/441842/3411879.jpg"
       ],
       "firstSeen": "2026-07-06T12:40:43.329Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-10-05T09:25:44.648Z"
     },
     {
@@ -680,7 +732,7 @@
         "/src/assets/listings/425734/3057505.jpg"
       ],
       "firstSeen": "2026-07-06T12:40:43.329Z",
-      "lastSeen": "2026-11-26T13:28:19.369Z",
+      "lastSeen": "2026-11-30T12:01:30.635Z",
       "statusChangedAt": "2026-11-26T13:28:19.369Z"
     },
     {
