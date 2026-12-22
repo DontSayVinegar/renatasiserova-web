@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-10T17:05:43.549Z",
+  "syncedAt": "2026-12-22T09:20:42.488Z",
   "source": "remax-scrape",
   "listings": [
     {
@@ -51,7 +51,7 @@
         "/src/assets/listings/454104/3688080.jpg"
       ],
       "firstSeen": "2026-11-30T12:01:30.635Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-11-30T12:01:30.635Z"
     },
     {
@@ -103,7 +103,7 @@
         "/src/assets/listings/453779/3680693.jpg"
       ],
       "firstSeen": "2026-11-24T12:47:21.919Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-12-10T17:05:43.549Z"
     },
     {
@@ -136,7 +136,7 @@
         "district": "Jabloňová",
         "region": "Hlavní město Praha"
       },
-      "status": "active",
+      "status": "reserved",
       "images": [
         "/src/assets/listings/453611/3677380.jpg",
         "/src/assets/listings/453611/3677381.jpg",
@@ -150,8 +150,8 @@
         "/src/assets/listings/453611/3677389.jpg"
       ],
       "firstSeen": "2026-11-21T10:01:44.740Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
-      "statusChangedAt": "2026-11-24T12:47:21.919Z"
+      "lastSeen": "2026-12-22T09:20:42.488Z",
+      "statusChangedAt": "2026-12-22T09:20:42.488Z"
     },
     {
       "id": "453414",
@@ -237,7 +237,7 @@
         "/src/assets/listings/453406/3672927.jpg"
       ],
       "firstSeen": "2026-11-19T10:35:43.261Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-11-19T10:35:43.261Z"
     },
     {
@@ -289,7 +289,7 @@
         "/src/assets/listings/452124/3645700.jpg"
       ],
       "firstSeen": "2026-11-02T09:46:18.922Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-11-02T09:46:18.922Z"
     },
     {
@@ -341,7 +341,7 @@
         "/src/assets/listings/452037/3643506.jpg"
       ],
       "firstSeen": "2026-10-31T08:39:12.459Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-10-31T08:39:12.459Z"
     },
     {
@@ -426,7 +426,7 @@
         "/src/assets/listings/448026/3556229.jpg"
       ],
       "firstSeen": "2026-09-11T07:24:32.597Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-11-11T09:42:32.471Z"
     },
     {
@@ -541,7 +541,7 @@
         "/src/assets/listings/444172/3466234.jpg"
       ],
       "firstSeen": "2026-07-17T05:26:38.775Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-09-17T07:54:09.829Z"
     },
     {
@@ -593,7 +593,7 @@
         "/src/assets/listings/441842/3411879.jpg"
       ],
       "firstSeen": "2026-07-06T12:40:43.329Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-10-05T09:25:44.648Z"
     },
     {
@@ -716,7 +716,7 @@
         "/src/assets/listings/425734/3057505.jpg"
       ],
       "firstSeen": "2026-07-06T12:40:43.329Z",
-      "lastSeen": "2026-12-10T17:05:43.549Z",
+      "lastSeen": "2026-12-22T09:20:42.488Z",
       "statusChangedAt": "2026-11-26T13:28:19.369Z"
     },
     {
